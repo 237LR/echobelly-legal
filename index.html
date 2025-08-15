@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EchoBelly - Legal Documents</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+            border-radius: 20px;
+            overflow: hidden;
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #FF6B9D, #C44CF1);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+        
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        .nav-tabs {
+            display: flex;
+            background: #f8f9fa;
+            border-bottom: 1px solid #dee2e6;
+            overflow-x: auto;
+        }
+        
+        .nav-tab {
+            flex: 1;
+            padding: 1rem 1.5rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #666;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            min-width: 120px;
+        }
+        
+        .nav-tab.active {
+            background: white;
+            color: #FF6B9D;
+            border-bottom: 3px solid #FF6B9D;
+        }
+        
+        .nav-tab:hover {
+            background: #e9ecef;
+            color: #333;
+        }
+        
+        .nav-tab.active:hover {
+            background: white;
+            color: #FF6B9D;
+        }
+        
+        .content {
+            padding: 2rem;
+            min-height: 500px;
+        }
+        
+        .document {
+            display: none;
+            animation: fadeIn 0.3s ease-in;
+        }
+        
+        .document.active {
+            display: block;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .document h1 {
+            color: #FF6B9D;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #FF6B9D;
+            padding-bottom: 0.5rem;
+        }
+        
+        .document h2 {
+            color: #333;
+            font-size: 1.3rem;
+            margin: 2rem 0 1rem 0;
+            padding-left: 0.5rem;
+            border-left: 4px solid #FF6B9D;
+        }
+        
+        .document h3 {
+            color: #555;
+            font-size: 1.1rem;
+            margin: 1.5rem 0 0.5rem 0;
+        }
+        
+        .document p {
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+        
+        .document ul {
+            margin: 1rem 0;
+            padding-left: 2rem;
+        }
+        
+        .document li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .document strong {
+            color: #FF6B9D;
+        }
+        
+        .meta-info {
+            background: #f8f9fa;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            border-left: 4px solid #FF6B9D;
+        }
+        
+        .meta-info p {
+            margin: 0;
+            font-weight: 500;
+        }
+        
+        .footer {
+            background: #f8f9fa;
+            padding: 2rem;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #dee2e6;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                margin: 1rem;
+                border-radius: 15px;
+            }
+            
+            .header {
+                padding: 2rem 1rem;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .content {
+                padding: 1.5rem;
+            }
+            
+            .nav-tab {
+                font-size: 0.8rem;
+                padding: 0.8rem 1rem;
+                min-width: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>EchoBelly Legal Documents</h1>
+            <p>Complete legal documentation for our pregnancy tracking app</p>
+        </div>
+        
+        <div class="nav-tabs">
+            <button class="nav-tab active" onclick="showDocument('privacy')">Privacy Policy</button>
+            <button class="nav-tab" onclick="showDocument('terms')">Terms of Service</button>
+            <button class="nav-tab" onclick="showDocument('eula')">EULA</button>
+            <button class="nav-tab" onclick="showDocument('subscription')">Subscription Terms</button>
+            <button class="nav-tab" onclick="showDocument('copyright')">Copyright</button>
+            <button class="nav-tab" onclick="showDocument('support')">Support</button>
+        </div>
+        
+        <div class="content">
+            <div id="privacy" class="document active">
+                <div class="meta-info">
+                    <p><strong>Effective Date:</strong> July 11th, 2025</p>
+                    <p><strong>Contact Email:</strong> karoljaworsky@gmail.com</p>
+                </div>
+                
+                <h1>Privacy Policy</h1>
+                
+                <h2>Introduction</h2>
+                <p>EchoBelly ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application and related services.</p>
+                
+                <h2>Information We Collect</h2>
+                
+                <h3>Personal Information</h3>
+                <ul>
+                    <li><strong>Account Information:</strong> Name, email address, profile picture</li>
+                    <li><strong>Health Data:</strong> Pregnancy information, due dates, symptoms, mood entries, kick counts, sleep patterns, hydration tracking</li>
+                    <li><strong>Meal & Nutrition Data:</strong> Food logs, dietary preferences, meal plans</li>
+                    <li><strong>Care Team Information:</strong> Healthcare provider details, appointment schedules</li>
+                    <li><strong>Birth Plan Details:</strong> Personal preferences and plans for delivery</li>
+                </ul>
+                
+                <h3>Automatically Collected Information</h3>
+                <ul>
+                    <li><strong>Device Information:</strong> Device type, operating system, unique device identifiers</li>
+                    <li><strong>Usage Data:</strong> App interactions, feature usage, session duration</li>
+                    <li><strong>Location Data:</strong> Only when explicitly granted for location-based features</li>
+                </ul>
+                
+                <h2>How We Use Your Information</h2>
+                <p>We use collected information to:</p>
+                <ul>
+                    <li>Provide personalized pregnancy tracking and health insights</li>
+                    <li>Send appointment reminders and health notifications</li>
+                    <li>Improve app functionality and user experience</li>
+                    <li>Provide customer support</li>
+                    <li>Ensure app security and prevent fraud</li>
+                </ul>
+                
+                <h2>Data Sharing and Disclosure</h2>
+                <p>We do not sell your personal information. We may share data only in these circumstances:</p>
+                <ul>
+                    <li><strong>With Your Consent:</strong> When you explicitly authorize sharing</li>
+                    <li><strong>Service Providers:</strong> Third-party services that help us operate the app</li>
+                    <li><strong>Legal Requirements:</strong> When required by law or to protect rights and safety</li>
+                    <li><strong>Healthcare Providers:</strong> Only when you explicitly choose to share with your care team</li>
+                </ul>
+                
+                <h2>Health Data Protection</h2>
+                <p>Your health information is treated with the highest level of security:</p>
+                <ul>
+                    <li>End-to-end encryption for sensitive health data</li>
+                    <li>Compliance with HIPAA privacy principles</li>
+                    <li>Regular security audits and updates</li>
+                    <li>Data minimization practices</li>
+                </ul>
+                
+                <h2>Your Rights and Choices</h2>
+                <p>You have the right to:</p>
+                <ul>
+                    <li>Access your personal information</li>
+                    <li>Correct inaccurate data</li>
+                    <li>Delete your account and associated data</li>
+                    <li>Opt-out of non-essential communications</li>
+                    <li>Control data sharing preferences</li>
+                </ul>
+                
+                <h2>Data Retention</h2>
+                <p>We retain your information only as long as necessary to provide services or as required by law. You may request deletion of your account and data at any time.</p>
+                
+                <h2>Children's Privacy</h2>
+                <p>EchoBelly is not intended for children under 13. We do not knowingly collect personal information from children under 13.</p>
+                
+                <h2>International Data Transfers</h2>
+                <p>Your information may be transferred to and processed in countries other than your own. We ensure appropriate safeguards are in place for such transfers.</p>
+                
+                <h2>Changes to This Policy</h2>
+                <p>We may update this Privacy Policy periodically. We will notify you of significant changes through the app or via email.</p>
+                
+                <h2>Contact Us</h2>
+                <p>For questions about this Privacy Policy or your data, contact us at:<br>
+                <strong>Email:</strong> karoljaworsky@gmail.com</p>
+                
+                <h2>Consent</h2>
+                <p>By using EchoBelly, you consent to the collection and use of your information as described in this Privacy Policy.</p>
+            </div>
+            
+            <div id="terms" class="document">
+                <div class="meta-info">
+                    <p><strong>Effective Date:</strong> July 11th, 2025</p>
+                    <p><strong>Contact Email:</strong> karoljaworsky@gmail.com</p>
+                </div>
+                
+                <h1>Terms of Service</h1>
+                
+                <h2>Acceptance of Terms</h2>
+                <p>By downloading, installing, or using the EchoBelly mobile application ("App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use the App.</p>
+                
+                <h2>Description of Service</h2>
+                <p>EchoBelly is a comprehensive pregnancy and maternity health tracking application that provides:</p>
+                <ul>
+                    <li>Pregnancy progress tracking and baby development information</li>
+                    <li>Health symptom and mood monitoring</li>
+                    <li>Nutrition planning and meal logging</li>
+                    <li>Appointment scheduling and care team management</li>
+                    <li>Educational content and community features</li>
+                    <li>Personalized insights and recommendations</li>
+                </ul>
+                
+                <h2>User Accounts and Responsibilities</h2>
+                
+                <h3>Account Creation</h3>
+                <ul>
+                    <li>You must provide accurate and complete information</li>
+                    <li>You are responsible for maintaining account security</li>
+                    <li>You must be at least 13 years old to use the App</li>
+                    <li>One account per person</li>
+                </ul>
+                
+                <h3>Prohibited Uses</h3>
+                <p>You agree not to:</p>
+                <ul>
+                    <li>Use the App for illegal purposes</li>
+                    <li>Share false or misleading health information</li>
+                    <li>Attempt to hack or compromise App security</li>
+                    <li>Violate any applicable laws or regulations</li>
+                    <li>Harass or harm other users</li>
+                    <li>Use automated systems to access the App</li>
+                </ul>
+                
+                <h2>Health Information Disclaimer</h2>
+                <p><strong>IMPORTANT:</strong> EchoBelly is not a medical device and should not replace professional medical advice.</p>
+                <ul>
+                    <li>Always consult healthcare professionals for medical decisions</li>
+                    <li>The App provides informational content only</li>
+                    <li>We do not diagnose, treat, or cure any medical conditions</li>
+                    <li>In case of medical emergencies, contact emergency services immediately</li>
+                </ul>
+                
+                <h2>Subscription Terms</h2>
+                
+                <h3>Free Tier Limitations</h3>
+                <ul>
+                    <li>Limited to 2 pregnancy memories total</li>
+                    <li>1 appointment scheduling</li>
+                    <li>1 check-in per day</li>
+                </ul>
+                
+                <h3>Premium Subscriptions</h3>
+                <ul>
+                    <li>Weekly: $1.99/week</li>
+                    <li>Monthly: $4.99/month</li>
+                    <li>Yearly: $29.99/year</li>
+                    <li>All subscriptions include 3-day free trial</li>
+                    <li>Automatic renewal unless cancelled</li>
+                    <li>Cancellation takes effect at end of current billing period</li>
+                </ul>
+                
+                <h2>Intellectual Property</h2>
+                
+                <h3>Our Rights</h3>
+                <ul>
+                    <li>EchoBelly and all related content are our property</li>
+                    <li>You may not copy, modify, or distribute our content</li>
+                    <li>All trademarks and logos are protected</li>
+                </ul>
+                
+                <h3>Your Content</h3>
+                <ul>
+                    <li>You retain ownership of content you create</li>
+                    <li>You grant us license to use your content to provide services</li>
+                    <li>You are responsible for content you share</li>
+                </ul>
+                
+                <h2>Privacy and Data Protection</h2>
+                <p>Your privacy is important to us. Please review our Privacy Policy, which governs how we collect, use, and protect your information.</p>
+                
+                <h2>Limitation of Liability</h2>
+                <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW:</p>
+                <ul>
+                    <li>We provide the App "as is" without warranties</li>
+                    <li>We are not liable for indirect, incidental, or consequential damages</li>
+                    <li>Our total liability is limited to the amount you paid for subscriptions</li>
+                </ul>
+                
+                <h2>Indemnification</h2>
+                <p>You agree to indemnify and hold us harmless from any claims, damages, or expenses arising from your use of the App or violation of these Terms.</p>
+                
+                <h2>Modifications</h2>
+                <p>We may update these Terms periodically. Continued use of the App after changes constitutes acceptance of new Terms.</p>
+                
+                <h2>Termination</h2>
+                <p>We may terminate or suspend your account for:</p>
+                <ul>
+                    <li>Violation of these Terms</li>
+                    <li>Illegal activity</li>
+                    <li>Extended inactivity</li>
+                    <li>Technical or security reasons</li>
+                </ul>
+                
+                <h2>Governing Law</h2>
+                <p>These Terms are governed by the laws of the jurisdiction where our company is located.</p>
+                
+                <h2>Dispute Resolution</h2>
+                <p>Any disputes will be resolved through binding arbitration in accordance with applicable arbitration rules.</p>
+                
+                <h2>Contact Information</h2>
+                <p>For questions about these Terms, contact us at:<br>
+                <strong>Email:</strong> karoljaworsky@gmail.com</p>
+                
+                <h2>Severability</h2>
+                <p>If any provision of these Terms is found unenforceable, the remaining provisions will continue in full force.</p>
+                
+                <h2>Entire Agreement</h2>
+                <p>These Terms, together with our Privacy Policy, constitute the entire agreement between you and EchoBelly.</p>
+                
+                <p>By using EchoBelly, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service.</p>
+            </div>
+            
+            <div id="eula" class="document">
+                <div class="meta-info">
+                    <p><strong>Effective Date:</strong> July 11th, 2025</p>
+                    <p><strong>Contact Email:</strong> karoljaworsky@gmail.com</p>
+                </div>
+                
+                <h1>End-User License Agreement (EULA)</h1>
+                
+                <h2>License Grant</h2>
+                <p>Subject to your compliance with these terms, we grant you a limited, non-exclusive, non-transferable, revocable license to download, install, and use the EchoBelly application on your personal devices.</p>
+                
+                <h2>Restrictions</h2>
+                <p>You may not:</p>
+                <ul>
+                    <li>Copy, modify, or create derivative works of the App</li>
+                    <li>Reverse engineer, decompile, or disassemble the App</li>
+                    <li>Remove any proprietary notices or labels</li>
+                    <li>Use the App for commercial purposes without permission</li>
+                    <li>Distribute, rent, lease, or sublicense the App</li>
+                </ul>
+                
+                <h2>Ownership</h2>
+                <p>The App and all intellectual property rights remain our exclusive property. This license does not transfer any ownership rights to you.</p>
+                
+                <h2>Updates and Modifications</h2>
+                <p>We may provide updates, patches, or new versions of the App. Your continued use constitutes acceptance of such updates.</p>
+                
+                <h2>Termination</h2>
+                <p>This license terminates automatically if you breach any terms. Upon termination, you must cease all use and delete all copies of the App.</p>
+                
+                <h2>Disclaimer of Warranties</h2>
+                <p>THE APP IS PROVIDED "AS IS" WITHOUT WARRANTIES OF ANY KIND. WE DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.</p>
+                
+                <h2>Limitation of Liability</h2>
+                <p>IN NO EVENT SHALL WE BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING FROM YOUR USE OF THE APP.</p>
+                
+                <h2>Governing Law</h2>
+                <p>This EULA is governed by applicable local laws. Any disputes will be resolved in accordance with our Terms of Service.</p>
+                
+                <h2>Contact</h2>
+                <p>For questions about this EULA, contact us at: <strong>karoljaworsky@gmail.com</strong></p>
+            </div>
+            
+            <div id="subscription" class="document">
+                <div class="meta-info">
+                    <p><strong>Effective Date:</strong> July 11th, 2025</p>
+                    <p><strong>Contact Email:</strong> karoljaworsky@gmail.com</p>
+                </div>
+                
+                <h1>Subscription Terms</h1>
+                
+                <h2>Subscription Plans</h2>
+                
+                <h3>Free Tier</h3>
+                <ul>
+                    <li>Limited to 2 pregnancy memories total</li>
+                    <li>1 appointment scheduling</li>
+                    <li>1 check-in per day</li>
+                    <li>Basic pregnancy tracking features</li>
+                </ul>
+                
+                <h3>Premium Subscriptions</h3>
+                <ul>
+                    <li><strong>Weekly Premium:</strong> $1.99/week</li>
+                    <li><strong>Monthly Premium:</strong> $4.99/month</li>
+                    <li><strong>Yearly Premium:</strong> $29.99/year (Best Value)</li>
+                    <li><strong>Yearly Promo:</strong> $14.99/year (Limited Time - 50% off)</li>
+                </ul>
+                
+                <h2>Premium Features</h2>
+                <p>Premium subscriptions include:</p>
+                <ul>
+                    <li>Unlimited pregnancy memories and photo storage</li>
+                    <li>Unlimited appointment tracking</li>
+                    <li>Unlimited daily check-ins</li>
+                    <li>Advanced analytics and insights</li>
+                    <li>Priority customer support</li>
+                    <li>Export and backup capabilities</li>
+                    <li>Family sharing features</li>
+                </ul>
+                
+                <h2>Free Trial</h2>
+                <ul>
+                    <li>All premium subscriptions include a 3-day free trial</li>
+                    <li>You can cancel anytime during the trial period</li>
+                    <li>If you don't cancel, you'll be charged for your chosen subscription</li>
+                    <li>Free trial is available once per user</li>
+                </ul>
+                
+                <h2>Payment and Billing</h2>
+                <ul>
+                    <li>Payment is charged to your App Store or Google Play account</li>
+                    <li>Subscriptions automatically renew unless cancelled</li>
+                    <li>You can manage subscriptions in your device's account settings</li>
+                    <li>Prices may vary by region due to local taxes and currency conversion</li>
+                </ul>
+                
+                <h2>Cancellation Policy</h2>
+                <ul>
+                    <li>You can cancel your subscription anytime</li>
+                    <li>Cancellation takes effect at the end of the current billing period</li>
+                    <li>No refunds for partial subscription periods</li>
+                    <li>You retain premium access until the end of your paid period</li>
+                </ul>
+                
+                <h2>Refund Policy</h2>
+                <ul>
+                    <li>Refunds are handled by Apple App Store or Google Play Store</li>
+                    <li>Refund eligibility is determined by their respective policies</li>
+                    <li>Contact the app store directly for refund requests</li>
+                    <li>We may provide refunds in exceptional circumstances</li>
+                </ul>
+                
+                <h2>Price Changes</h2>
+                <ul>
+                    <li>We may change subscription prices with advance notice</li>
+                    <li>Existing subscribers will be notified before price changes take effect</li>
+                    <li>Price changes apply to new billing cycles</li>
+                    <li>You can cancel before price changes take effect</li>
+                </ul>
+                
+                <h2>Service Availability</h2>
+                <ul>
+                    <li>We strive for 99.9% uptime but cannot guarantee uninterrupted service</li>
+                    <li>Maintenance windows may temporarily affect availability</li>
+                    <li>No compensation for brief service interruptions</li>
+                </ul>
+                
+                <h2>Account Termination</h2>
+                <ul>
+                    <li>If your account is terminated for violations, no refunds will be provided</li>
+                    <li>Outstanding subscription charges remain due</li>
+                    <li>You may lose access to all premium features immediately</li>
+                </ul>
+                
+                <h2>Contact for Billing Issues</h2>
+                <p>For billing questions or subscription support, contact us at:<br>
+                <strong>Email:</strong> karoljaworsky@gmail.com</p>
+                
+                <p>By subscribing to EchoBelly Premium, you agree to these Subscription Terms in addition to our Terms of Service and Privacy Policy.</p>
+            </div>
+            
+            <div id="copyright" class="document">
+                <div class="meta-info">
+                    <p><strong>Effective Date:</strong> July 11th, 2025</p>
+                    <p><strong>Contact Email:</strong> karoljaworsky@gmail.com</p>
+                </div>
+                
+                <h1>Copyright Notice</h1>
+                
+                <h2>Copyright Ownership</h2>
+                <p>© 2025 EchoBelly. All rights reserved.</p>
+                
+                <p>The EchoBelly mobile application, including but not limited to its design, graphics, text, images, logos, icons, software code, and all other materials, is protected by copyright laws and international treaty provisions.</p>
+                
+                <h2>Intellectual Property Rights</h2>
+                
+                <h3>Our Protected Content</h3>
+                <ul>
+                    <li>EchoBelly trademark and logo</li>
+                    <li>App interface design and user experience</li>
+                    <li>Educational content and articles</li>
+                    <li>Software algorithms and code</li>
+                    <li>Graphics, icons, and visual elements</li>
+                    <li>Audio content and sound effects</li>
+                </ul>
+                
+                <h3>Third-Party Content</h3>
+                <ul>
+                    <li>Medical information licensed from healthcare providers</li>
+                    <li>Nutritional data from certified databases</li>
+                    <li>Images and media used under appropriate licenses</li>
+                    <li>Third-party libraries and frameworks (used under their respective licenses)</li>
+                </ul>
+                
+                <h2>User-Generated Content</h2>
+                
+                <h3>Your Rights</h3>
+                <ul>
+                    <li>You retain ownership of content you create in the app</li>
+                    <li>Your pregnancy memories, photos, and journal entries remain yours</li>
+                    <li>Personal data is governed by our Privacy Policy</li>
+                </ul>
+                
+                <h3>License to Us</h3>
+                <p>By using EchoBelly, you grant us a limited license to:</p>
+                <ul>
+                    <li>Store and display your content within the app</li>
+                    <li>Process your content to provide app functionality</li>
+                    <li>Create backups and synchronize across your devices</li>
+                    <li>Use anonymized, aggregated data for service improvement</li>
+                </ul>
+                
+                <h2>Permitted Uses</h2>
+                <p>You may:</p>
+                <ul>
+                    <li>Use the app for personal, non-commercial purposes</li>
+                    <li>Share content with your healthcare providers as needed</li>
+                    <li>Export your own data in supported formats</li>
+                    <li>Take screenshots for personal reference</li>
+                </ul>
+                
+                <h2>Prohibited Uses</h2>
+                <p>You may not:</p>
+                <ul>
+                    <li>Copy, distribute, or reproduce any part of the app</li>
+                    <li>Modify, adapt, or create derivative works</li>
+                    <li>Use our content for commercial purposes</li>
+                    <li>Remove copyright notices or proprietary markings</li>
+                    <li>Reverse engineer the app or extract source code</li>
+                </ul>
+                
+                <h2>DMCA Compliance</h2>
+                
+                <h3>Copyright Infringement Claims</h3>
+                <p>If you believe your copyrighted work has been infringed, please provide:</p>
+                <ul>
+                    <li>A physical or electronic signature of the copyright owner</li>
+                    <li>Identification of the copyrighted work claimed to be infringed</li>
+                    <li>Location of the allegedly infringing material</li>
+                    <li>Your contact information</li>
+                    <li>A statement of good faith belief that use is not authorized</li>
+                    <li>A statement of accuracy and authority to act on behalf of the owner</li>
+                </ul>
+                
+                <h3>Counter-Notification</h3>
+                <p>If you believe content was wrongly removed, you may file a counter-notification with the same contact information.</p>
+                
+                <h2>Fair Use</h2>
+                <p>Limited use of copyrighted material may be permitted under fair use doctrine for purposes such as:</p>
+                <ul>
+                    <li>Educational and informational use</li>
+                    <li>Research and commentary</li>
+                    <li>Personal backup and synchronization</li>
+                </ul>
+                
+                <h2>International Copyright</h2>
+                <p>EchoBelly respects international copyright laws and treaties, including:</p>
+                <ul>
+                    <li>Berne Convention for the Protection of Literary and Artistic Works</li>
+                    <li>World Intellectual Property Organization (WIPO) treaties</li>
+                    <li>Digital Millennium Copyright Act (DMCA)</li>
+                </ul>
+                
+                <h2>Enforcement</h2>
+                <p>We actively protect our intellectual property rights and will pursue legal action against unauthorized use of our copyrighted materials.</p>
+                
+                <h2>Contact for Copyright Issues</h2>
+                <p>For copyright-related questions or to report infringement, contact us at:<br>
+                <strong>Email:</strong> karoljaworsky@gmail.com</p>
+                
+                <p>This Copyright Notice is part of our Terms of Service and is incorporated by reference.</p>
+            </div>
+            
+            <div id="support" class="document">
+                <div class="meta-info">
+                    <p><strong>Effective Date:</strong> July 11th, 2025</p>
+                    <p><strong>Contact Email:</strong> karoljaworsky@gmail.com</p>
+                </div>
+                
+                <h1>Support Information</h1>
+                
+                <h2>Getting Help</h2>
+                <p>We're here to help you get the most out of EchoBelly. Our support team is committed to providing timely, helpful assistance for all your questions and concerns.</p>
+                
+                <h2>Contact Methods</h2>
+                
+                <h3>Primary Support</h3>
+                <ul>
+                    <li><strong>Email:</strong> karoljaworsky@gmail.com</li>
+                    <li><strong>Response Time:</strong> Within 24-48 hours</li>
+                    <li><strong>Language:</strong> English (primary)</li>
+                </ul>
+                
+                <h3>In-App Support</h3>
+                <ul>
+                    <li>Use the "Help & Support" section in the app</li>
+                    <li>Submit feedback directly through the app</li>
+                    <li>Access FAQ and troubleshooting guides</li>
+                </ul>
+                
+                <h2>Support Hours</h2>
+                <ul>
+                    <li><strong>Email Support:</strong> Monday - Friday, 9 AM - 6 PM (your local time)</li>
+                    <li><strong>Emergency Issues:</strong> We monitor critical issues 24/7</li>
+                    <li><strong>Premium Support:</strong> Priority response for premium subscribers</li>
+                </ul>
+                
+                <h2>What We Can Help With</h2>
+                
+                <h3>Technical Issues</h3>
+                <ul>
+                    <li>App crashes or performance problems</li>
+                    <li>Login and account access issues</li>
+                    <li>Data synchronization problems</li>
+                    <li>Feature not working as expected</li>
+                    <li>Installation and update issues</li>
+                </ul>
+                
+                <h3>Account and Subscription</h3>
+                <ul>
+                    <li>Subscription billing questions</li>
+                    <li>Cancellation and refund requests</li>
+                    <li>Account settings and preferences</li>
+                    <li>Data export and backup</li>
+                    <li>Privacy and security concerns</li>
+                </ul>
+                
+                <h3>General Questions</h3>
+                <ul>
+                    <li>How to use specific features</li>
+                    <li>Best practices for pregnancy tracking</li>
+                    <li>Understanding your data and insights</li>
+                    <li>Sharing data with healthcare providers</li>
+                    <li>Feature requests and suggestions</li>
+                </ul>
+                
+                <h2>Before Contacting Support</h2>
+                
+                <h3>Try These First</h3>
+                <ul>
+                    <li>Check our in-app FAQ section</li>
+                    <li>Restart the app and try again</li>
+                    <li>Ensure you have the latest app version</li>
+                    <li>Check your internet connection</li>
+                    <li>Try logging out and back in</li>
+                </ul>
+                
+                <h3>Information to Include</h3>
+                <p>When contacting support, please provide:</p>
+                <ul>
+                    <li>Your device type and operating system version</li>
+                    <li>EchoBelly app version</li>
+                    <li>Detailed description of the issue</li>
+                    <li>Steps to reproduce the problem</li>
+                    <li>Screenshots or screen recordings if applicable</li>
+                    <li>Your account email (for account-related issues)</li>
+                </ul>
+                
+                <h2>Emergency Situations</h2>
+                
+                <h3>Medical Emergencies</h3>
+                <p><strong>IMPORTANT:</strong> EchoBelly is not for medical emergencies.</p>
+                <ul>
+                    <li>For medical emergencies, call emergency services immediately</li>
+                    <li>Contact your healthcare provider for urgent medical concerns</li>
+                    <li>EchoBelly is a tracking tool, not a medical diagnostic device</li>
+                </ul>
+                
+                <h3>Critical App Issues</h3>
+                <p>For critical issues affecting app security or data integrity:</p>
+                <ul>
+                    <li>Email us immediately with "CRITICAL" in the subject line</li>
+                    <li>We monitor for critical issues 24/7</li>
+                    <li>Provide detailed information about the security concern</li>
+                </ul>
+                
+                <h2>Premium Support Benefits</h2>
+                <p>Premium subscribers receive:</p>
+                <ul>
+                    <li>Priority response (within 12-24 hours)</li>
+                    <li>Direct access to senior support specialists</li>
+                    <li>Advanced troubleshooting assistance</li>
+                    <li>Priority for feature requests and feedback</li>
+                </ul>
+                
+                <h2>Community Support</h2>
+                <ul>
+                    <li>Connect with other users through our community features</li>
+                    <li>Share experiences and tips (while maintaining privacy)</li>
+                    <li>Participate in beta testing for new features</li>
+                </ul>
+                
+                <h2>Feedback and Suggestions</h2>
+                <p>We value your input:</p>
+                <ul>
+                    <li>Use the in-app feedback feature</li>
+                    <li>Email us your feature requests</li>
+                    <li>Rate and review the app in your app store</li>
+                    <li>Participate in user surveys when available</li>
+                </ul>
+                
+                <h2>Response Times</h2>
+                <ul>
+                    <li><strong>General Inquiries:</strong> 24-48 hours</li>
+                    <li><strong>Technical Issues:</strong> 12-24 hours</li>
+                    <li><strong>Billing Questions:</strong> 24 hours</li>
+                    <li><strong>Critical Issues:</strong> Within 4 hours</li>
+                    <li><strong>Premium Support:</strong> 12-24 hours</li>
+                </ul>
+                
+                <h2>Language Support</h2>
+                <ul>
+                    <li><strong>Primary:</strong> English</li>
+                    <li><strong>Limited Support:</strong> Spanish, German, French</li>
+                    <li>Translation services available for complex issues</li>
+                </ul>
+                
+                <h2>Escalation Process</h2>
+                <p>If you're not satisfied with the initial response:</p>
+                <ul>
+                    <li>Reply to your support ticket requesting escalation</li>
+                    <li>Your case will be reviewed by a senior support specialist</li>
+                    <li>Management review available for unresolved issues</li>
+                </ul>
+                
+                <h2>Support Resources</h2>
+                <ul>
+                    <li>In-app help documentation</li>
+                    <li>Video tutorials (coming soon)</li>
+                    <li>Best practices guides</li>
+                    <li>Troubleshooting checklists</li>
+                </ul>
+                
+                <p>We're committed to providing excellent support and helping you have the best possible experience with EchoBelly. Don't hesitate to reach out with any questions or concerns!</p>
+                
+                <p><strong>Contact us:</strong> karoljaworsky@gmail.com</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>© 2025 EchoBelly. All rights reserved. | Last updated: July 11th, 2025</p>
+        </div>
+    </div>
+    
+    <script>
+        function showDocument(docId) {
+            // Hide all documents
+            const documents = document.querySelectorAll('.document');
+            documents.forEach(doc => {
+                doc.classList.remove('active');
+            });
+            
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.nav-tab');
+            tabs.forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Show selected document
+            document.getElementById(docId).classList.add('active');
+            
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+            
+            // Scroll to top of content
+            document.querySelector('.content').scrollTop = 0;
+        }
+        
+        // Add smooth scrolling for better UX
+        document.querySelector('.content').style.scrollBehavior = 'smooth';
+    </script>
+</body>
+</html>
